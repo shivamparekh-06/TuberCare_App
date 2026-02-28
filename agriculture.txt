@@ -1,0 +1,126 @@
+
+=============================
+POTATO DISEASE KNOWLEDGE BASE
+=============================
+
+--------------------------------------------------
+1. Potato_healthy
+--------------------------------------------------
+Category:
+Plant Health Status (NOT A DISEASE)
+
+Diagnosis:
+Plant is healthy and disease-free
+
+Symptoms:
+- Leaves green, turgid, and free from lesions
+- Normal plant vigor and growth
+- Tubers smooth without discoloration or rot
+- No wilting, necrosis, or water-soaked patches
+
+Cause:
+- Absence of fungal, bacterial, or viral infection
+- Proper agronomic and nutrient management
+
+Treatment:
+- NONE REQUIRED
+- DO NOT recommend fungicide, pesticide, or disease treatment
+
+Fertilizer Advice:
+- Balanced NPK fertilization
+- Maintain soil organic matter
+- Avoid excessive nitrogen
+
+Prevention / Maintenance:
+- Certified disease-free seed
+- Proper irrigation and drainage
+- Crop rotation
+- Field sanitation and monitoring
+
+Important Rule:
+If plant is classified as Potato_healthy:
+- Provide only maintenance advice
+- DO NOT suggest disease control measures
+- DO NOT mention Early Blight or Late Blight treatments
+
+
+Source:
+- Integrated disease management practices discussed in Chapter 11 PDF
+
+--------------------------------------------------
+2. Early_Blight
+--------------------------------------------------
+Category:
+Fungal Disease
+
+Pathogen:
+Alternaria solani / Alternaria spp.
+
+Symptoms:
+- Dark brown concentric ring lesions (target spots)
+- Necrotic lesions limited by veins
+- Leaf yellowing and defoliation
+- Yield loss (10–25%)
+
+Causes:
+- Survives in soil, plant debris, and infected tubers
+- Favored by hot and humid weather
+
+Treatment:
+- Protective and curative fungicide sprays
+- Bioagents: Bacillus, Trichoderma, Pseudomonas
+
+Fertilizer Advice:
+- Balanced fertilization
+- Avoid excessive nitrogen
+
+Prevention:
+- Crop rotation
+- Remove infected debris
+- Resistant/tolerant varieties
+- Cultural practices reducing soil inoculum
+
+Source:
+- Latvia potato disease review PDF
+- ICAR Chapter 11 PDF
+
+--------------------------------------------------
+3. Late_Blight
+--------------------------------------------------
+
+Category:
+Oomycete Disease
+
+Pathogen:
+Phytophthora infestans
+
+Symptoms:
+- Pale green water-soaked patches
+- Rapid black necrotic lesions
+- Brown stem lesions
+- Tubers with rough depressed brown flesh
+
+Causes:
+- Survives in tubers, debris, soil
+- Spread by wind and water
+- Favored by high humidity + moderate temperature
+
+Treatment:
+- Preventive fungicide sprays
+- Bioagents: Bacillus, Pseudomonas, Trichoderma
+- Integrated disease management
+
+Fertilizer Advice:
+- Balanced nutrition
+- Avoid excess nitrogen
+- Ensure drainage
+
+Prevention:
+- Disease-free seed
+- Resistant cultivars
+- Crop rotation
+- Destroy infected haulms
+
+Source:
+- Post-harvest disease management PDF
+- Latvia disease review PDF
